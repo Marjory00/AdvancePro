@@ -1,0 +1,84 @@
+# ------------------------------------
+# ADVANCEPRO .GITIGNORE
+# Consolidated for Python/Django and React/Vite
+# ------------------------------------
+
+# ------------------------------------
+# Global and Logs
+# ------------------------------------
+# macOS files
+.DS_Store
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+secret_settings.py
+
+# ------------------------------------
+# Editor / IDE ignores
+# ------------------------------------
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# JetBrains/IntelliJ/PyCharm
+.idea/
+*.iml
+*.iws
+*.suo
+*.suo
+
+# Windows
+Thumbs.db
+
+# ------------------------------------
+# PYTHON / DJANGO BACKEND IGNORES
+# Path: /backend/
+# ------------------------------------
+# Virtual Environment
+/backend/venv/
+
+# Byte-compiled files
+*.pyc
+__pycache__/
+
+# Database files
+/backend/db.sqlite3
+
+# Django-specific cache
+/backend/.coverage
+/backend/.pytest_cache/
+/backend/staticfiles/
+/backend/media/
+
+# ------------------------------------
+# NODE / REACT FRONTEND IGNORES
+# Path: /frontend/
+# ------------------------------------
+# Node Dependencies
+/frontend/node_modules/
+
+# Build output
+/frontend/dist/
+/frontend/dist-ssr/
+/frontend/build/
+
+# Vite/Tooling
+*.local
+
+# Frontend-specific logs (if placed in root)
+npm-debug.log*
+yarn-error.log*
